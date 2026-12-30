@@ -57,8 +57,8 @@ $ cat stack-favorito.txt
 <p align="center">
   <a href="https://franmanic-portfolio.vercel.app"><img src="assets/b-web.png" height="44" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/franmanic"><img src="assets/b-in.png" height="44" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/franmanicc"><img src="assets/b-ig.png" height="44" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@franmanic_dev"><img src="assets/b-tt.png" height="44" alt="TikTok" /></a>
+  <a href="https://www.instagram.com/franmanicc"><img src="assets/icon-instagram.png" height="44" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@franmanic_dev"><img src="assets/icon-tiktok.png" height="44" alt="TikTok" /></a>
   <a href="mailto:frhurtado10@gmail.com"><img src="assets/b-mail.png" height="44" alt="Email" /></a>
 </p>
 
