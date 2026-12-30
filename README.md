@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://wa.me/51932230390?text=Hola%20Francisco%2C%20vi%20tu%20GitHub%20y%20quiero%20una%20web%20para%20mi%20negocio"><img src="assets/b-wa.png" height="44" alt="Escríbeme al WhatsApp" /></a>
   <a href="https://franmanic-portfolio.vercel.app"><img src="assets/b-web.png" height="44" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/franmanic"><img src="assets/b-in.png" height="44" alt="LinkedIn" /></a>
 </p>
 
 <br />
@@ -15,18 +15,16 @@
 $ whoami
 francisco hurtado · ingeniero de software (UPC) · lima, perú
 
-$ cat que-hago.txt
-▸ páginas web y landing pages para negocios
+$ cat enfoque.txt
+▸ desarrollo frontend y full stack
 ▸ sistemas web a medida: citas, inventario, cobros y reportes
-▸ apps web con Vue, Astro y React
+▸ sitios en producción para clientes reales
 
-$ cat como-trabajo.txt
-▸ tu web lista en 7 días
-▸ 50% al inicio · 50% cuando la ves terminada
-▸ con contrato
+$ cat stack-favorito.txt
+▸ Vue · Astro · React · TypeScript · Tailwind · Firebase
 ```
 
-<sub>EN · Software engineer from Lima, Peru. I build websites and custom web systems for small businesses.</sub>
+<sub>EN · Software engineer from Lima, Peru. Frontend and full stack developer building web apps and custom web systems.</sub>
 
 <br /><br />
 
@@ -47,9 +45,9 @@ $ cat como-trabajo.txt
 <img src="assets/sec-actividad.png" width="100%" alt="03 · actividad" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/franmanic2/franmanic2/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/franmanic2/franmanic2/output/github-contribution-grid-snake.svg">
-  <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/franmanic2/franmanic2/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/franmanic2/franmanic2/output/github-contribution-grid-snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/franmanic2/franmanic2/output/github-contribution-grid-snake.svg?v=2">
+  <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/franmanic2/franmanic2/output/github-contribution-grid-snake.svg?v=2" width="100%">
 </picture>
 
 <br />
@@ -57,7 +55,6 @@ $ cat como-trabajo.txt
 <img src="assets/sec-contacto.png" width="100%" alt="04 · contacto" />
 
 <p align="center">
-  <a href="https://wa.me/51932230390?text=Hola%20Francisco%2C%20vi%20tu%20GitHub%20y%20quiero%20una%20web%20para%20mi%20negocio"><img src="assets/b-wa.png" height="44" alt="WhatsApp" /></a>
   <a href="https://franmanic-portfolio.vercel.app"><img src="assets/b-web.png" height="44" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/franmanic"><img src="assets/b-in.png" height="44" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/franmanicc"><img src="assets/b-ig.png" height="44" alt="Instagram" /></a>
@@ -67,4 +64,4 @@ $ cat como-trabajo.txt
 
 <br />
 
-<img src="assets/foot.png" width="100%" alt="franmanic.dev · webs y sistemas para negocios · hecho en lima, perú" />
+<img src="assets/foot.png" width="100%" alt="franmanic2 · webs y sistemas para negocios · hecho en lima, perú" />
